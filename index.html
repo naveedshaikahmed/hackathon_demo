@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Agriculture System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌾 Smart Agriculture Advisory System</h1>
+
+    <div class="form-box">
+        <label>Soil Type</label>
+        <select id="soil">
+            <option value="black">Black Soil</option>
+            <option value="red">Red Soil</option>
+            <option value="sandy">Sandy Soil</option>
+        </select>
+
+        <label>Temperature (°C)</label>
+        <input type="number" id="temp" placeholder="Enter temperature">
+
+        <label>Humidity (%)</label>
+        <input type="number" id="humidity" placeholder="Enter humidity">
+
+        <label>Soil Moisture (%)</label>
+        <input type="number" id="moisture" placeholder="Enter soil moisture">
+
+        <button onclick="analyzeData()">Get Recommendation</button>
+    </div>
+
+    <div class="result-box">
+        <h3>🌱 Crop Recommendation</h3>
+        <p id="cropResult">---</p>
+
+        <h3>🐛 Pest Alert</h3>
+        <p id="pestResult">---</p>
+
+        <h3>💧 Irrigation Schedule</h3>
+        <p id="irrigationResult">---</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
